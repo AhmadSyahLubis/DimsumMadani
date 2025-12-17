@@ -1,0 +1,5 @@
+Email: newadmin@dimsummadani.com
+Password: admin123
+
+Email: user@dimsummadani.com
+Password: user123
